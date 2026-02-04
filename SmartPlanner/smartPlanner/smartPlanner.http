@@ -1,0 +1,6 @@
+@smartPlanner_HostAddress = http://localhost:5208
+
+GET {{smartPlanner_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
